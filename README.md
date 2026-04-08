@@ -14,6 +14,7 @@ csc4005_lab1_neu_mlp_starter/
 ├── configs/
 │   └── baseline.json
 ├── docs/
+│   └── LAB_GUIDE_LAB1.md
 │   └── WANDB_GUIDE.md
 ├── notebooks/
 ├── outputs/
